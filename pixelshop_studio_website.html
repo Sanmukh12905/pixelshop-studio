@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Affordable promotional poster design for local shops and small businesses.">
+<title>PixelShop Studio | Posters for Local Businesses</title>
+<style>
+:root{--ink:#172033;--muted:#657086;--paper:#f7f8fc;--purple:#6941e8;--cyan:#19b8b0;--line:#e7e9f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:1.2rem;letter-spacing:-.6px}.logo span{color:var(--purple)}
+.navlinks{display:flex;gap:24px;color:#4c566b;font-size:.94rem}.navlinks a:hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--purple);color:white;padding:13px 19px;border-radius:12px;font-weight:750;border:0;cursor:pointer}
+.btn:hover{filter:brightness(.95)}.btn.light{background:#eee9ff;color:#4e2dc7}
+.hero{padding:76px 0 66px;background:radial-gradient(circle at 85% 15%,#e8e0ff 0,transparent 30%),linear-gradient(135deg,#fff 0%,#f4f1ff 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+.eyebrow{display:inline-block;background:#e9e3ff;color:#5535c7;border-radius:99px;padding:7px 12px;font-size:.78rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.02;letter-spacing:-3px;margin:18px 0}
+h1 em{font-style:normal;color:var(--purple)}.lead{font-size:1.12rem;line-height:1.7;color:var(--muted);max-width:540px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.smallnote{font-size:.83rem;color:var(--muted);margin-top:16px}
+.poster-stack{position:relative;min-height:390px;display:grid;place-items:center}
+.poster{width:220px;height:292px;border-radius:18px;padding:20px;color:white;box-shadow:0 22px 45px #23204a25;position:absolute;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.poster:after{content:"";position:absolute;width:180px;height:180px;border:24px solid #ffffff28;border-radius:50%;right:-65px;top:55px}
+.poster b{font-size:1.8rem;line-height:1.02;z-index:1}.poster small,.poster strong{z-index:1}.p1{background:linear-gradient(145deg,#ff8b35,#e83d68);transform:rotate(-10deg) translate(-80px,5px)}.p2{background:linear-gradient(145deg,#6245e9,#1d9ed2);transform:rotate(7deg) translate(65px,-10px);z-index:2}.p3{background:linear-gradient(145deg,#13a88e,#b1bd37);transform:rotate(2deg) translate(0,92px);z-index:1;width:185px;height:245px}
+section{padding:72px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 35px}.section-head h2{font-size:2.2rem;letter-spacing:-1.2px;margin:0 0 10px}.section-head p{color:var(--muted);line-height:1.6;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.icon{width:46px;height:46px;border-radius:14px;background:#eee9ff;display:grid;place-items:center;font-size:1.35rem}.card h3{margin:16px 0 8px}.card p{color:var(--muted);line-height:1.6;margin:0}
+.portfolio{background:#fff}.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sample{border-radius:18px;min-height:260px;padding:22px;color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.sample:after{content:"";position:absolute;width:170px;height:170px;border:22px solid #ffffff25;border-radius:50%;right:-45px;bottom:-55px}.sample>*{z-index:1}.sample h3{font-size:1.9rem;line-height:1.05;margin:0;max-width:230px}.sample p{font-weight:700;opacity:.9}.s1{background:linear-gradient(145deg,#ed673e,#b51d55)}.s2{background:linear-gradient(145deg,#305ed8,#16a6b6)}.s3{background:linear-gradient(145deg,#1a9b78,#9eae28)}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{background:white;border:1px solid var(--line);border-radius:18px;padding:25px}.price.featured{border:2px solid var(--purple);box-shadow:0 12px 35px #6941e815}.price h3{margin:0 0 8px}.amount{font-size:2rem;font-weight:900;letter-spacing:-1px;margin:12px 0}.price p,.price li{color:var(--muted);line-height:1.6}.price ul{padding-left:19px}
+.order{background:#171d32;color:white}.order .section-head p{color:#c1c7d8}.formbox{max-width:680px;margin:auto;background:#222a43;border:1px solid #39435f;border-radius:20px;padding:25px}
+label{display:block;font-size:.9rem;font-weight:700;margin:14px 0 7px}input,select,textarea{width:100%;padding:13px;border:1px solid #53607c;background:#171e33;color:white;border-radius:10px;font:inherit}textarea{min-height:110px;resize:vertical}.formbox .btn{width:100%;margin-top:18px}.hint{font-size:.82rem;color:#c1c7d8;line-height:1.5;margin-top:12px}
+footer{padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;gap:18px}.poster-stack{min-height:350px}.cards,.samples,.pricing{grid-template-columns:1fr}.sample{min-height:220px}section{padding:56px 0}h1{letter-spacing:-2px}.formbox{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">PIXEL<span>SHOP</span> STUDIO</a>
+<div class="navlinks"><a href="#services">Services</a><a href="#work">Our work</a><a href="#pricing">Pricing</a><a href="#order">Order</a></div>
+<a class="btn" href="#order">Request a poster</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">Designs for local businesses</span>
+<h1>Make your shop <em>stand out.</em></h1>
+<p class="lead">Eye-catching promotional posters for offers, new arrivals, festivals and everyday shop announcements. Simple designs. Clear prices. Made for your business.</p>
+<div class="actions"><a class="btn" href="#order">Get a poster</a><a class="btn light" href="#work">See sample designs</a></div>
+<p class="smallnote">Affordable design service for grocery, clothing, mobile and stationery shops.</p></div>
+<div class="poster-stack" aria-label="Examples of colourful promotional poster designs">
+<div class="poster p1"><small>WEEKEND SPECIAL</small><b>BIG<br>DEALS!</b><strong>SHOP & SAVE</strong></div>
+<div class="poster p2"><small>NEW ARRIVALS</small><b>FRESH<br>STYLE</b><strong>JUST IN</strong></div>
+<div class="poster p3"><small>FESTIVE OFFER</small><b>SALE<br>TIME</b><strong>LIMITED OFFER</strong></div>
+</div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><h2>Designs that help shops promote</h2><p>Choose the kind of poster your shop needs. We can create designs for print or social media.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🛍️</div><h3>Offer & sale posters</h3><p>Promote discounts, combo offers, seasonal sales and special prices.</p></div>
+<div class="card"><div class="icon">✨</div><h3>New product posters</h3><p>Showcase new arrivals, popular products and shop announcements.</p></div>
+<div class="card"><div class="icon">🎉</div><h3>Festival posters</h3><p>Share festive greetings, holiday timings and celebration offers.</p></div>
+</div></div></section>
+<section class="portfolio" id="work"><div class="wrap"><div class="section-head"><h2>Sample design gallery</h2><p>These are concept samples to show possible styles. Replace them with your own finished designs before advertising your portfolio.</p></div>
+<div class="samples">
+<div class="sample s1"><p>GROCERY • SPECIAL OFFER</p><h3>Fresh deals.<br>Every day.</h3><p>YOUR SHOP NAME · SAVE MORE</p></div>
+<div class="sample s2"><p>MOBILE STORE • NEW ARRIVAL</p><h3>Upgrade<br>your day.</h3><p>ACCESSORIES & MORE</p></div>
+<div class="sample s3"><p>FASHION • FESTIVE EDIT</p><h3>New season.<br>New style.</h3><p>VISIT US TODAY</p></div>
+</div></div></section>
+<section id="pricing"><div class="wrap"><div class="section-head"><h2>Simple starting prices</h2><p>Example introductory prices. Confirm the final price and delivery time with each customer before accepting an order.</p></div>
+<div class="pricing">
+<div class="price"><h3>Basic poster</h3><div class="amount">₹49</div><p>One simple promotional design.</p><ul><li>One size</li><li>One revision</li><li>Digital JPG/PNG</li></ul></div>
+<div class="price featured"><h3>Shop special</h3><div class="amount">₹99</div><p>A more detailed shop promotion.</p><ul><li>One custom design</li><li>Up to two revisions</li><li>Digital JPG/PNG</li></ul></div>
+<div class="price"><h3>Monthly pack</h3><div class="amount">₹299</div><p>For shops that need regular designs.</p><ul><li>Up to four posters</li><li>One revision each</li><li>Agree schedule in advance</li></ul></div>
+</div></div></section>
+<section class="order" id="order"><div class="wrap"><div class="section-head"><h2>Request a poster</h2><p>Tell us what your shop needs. This demo form prepares an enquiry message for a parent/guardian-managed contact email.</p></div>
+<div class="formbox"><form id="orderForm">
+<label for="shop">Shop or business name</label><input id="shop" required placeholder="e.g. Sunrise Grocery">
+<label for="type">Type of shop</label><select id="type"><option>Grocery shop</option><option>Mobile shop</option><option>Clothing shop</option><option>Stationery shop</option><option>Other business</option></select>
+<label for="poster">What poster do you need?</label><select id="poster"><option>Sale or discount offer</option><option>New product or arrival</option><option>Festival greeting or offer</option><option>Shop announcement</option><option>Other</option></select>
+<label for="details">Details to include</label><textarea id="details" placeholder="Offer, product name, date, preferred colours, poster size..."></textarea>
+<label for="email">Your email (optional)</label><input id="email" type="email" placeholder="shop@example.com">
+<button class="btn" type="submit">Prepare enquiry email</button>
+<p class="hint">Demo setup: before publishing, replace the placeholder email in the website code with an email account managed by your parent/guardian. The form opens the visitor's email app; it does not send anything automatically.</p>
+<p id="status" class="hint" role="status"></p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap foot"><span><strong>PIXELSHOP STUDIO</strong> · Posters for local businesses</span><span>Portfolio demo · Add your real designs and parent-managed contact before publishing.</span></div></footer>
+<script>
+const CONTACT_EMAIL = "REPLACE_WITH_PARENT_MANAGED_EMAIL@example.com";
+document.getElementById("orderForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ if(CONTACT_EMAIL.startsWith("REPLACE_")){
+   document.getElementById("status").textContent="This demo is not connected yet. Ask a parent/guardian to add a managed contact email before publishing.";
+   return;
+ }
+ const v=id=>document.getElementById(id).value.trim();
+ const subject=encodeURIComponent("Poster enquiry - "+v("shop"));
+ const body=encodeURIComponent(
+ "Shop: "+v("shop")+
+ "\nShop type: "+v("type")+
+ "\nPoster type: "+v("poster")+
+ "\nDetails: "+v("details")+
+ "\nCustomer email: "+v("email")
+ );
+ window.location.href="mailto:"+CONTACT_EMAIL+"?subject="+subject+"&body="+body;
+});
+</script>
+</body></html>
